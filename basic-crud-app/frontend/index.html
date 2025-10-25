@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Basic CRUD App</title>
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;margin:24px;background:#f6f8fb}
+    .card{max-width:720px;margin:0 auto;background:#fff;padding:16px;border-radius:8px;box-shadow:0 6px 18px rgba(20,30,60,0.08)}
+    ul{list-style:none;padding:0}
+    li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #eee}
+    button{margin-left:8px}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Items</h1>
+    <div>
+      <input id="name" placeholder="Novo item" />
+      <button id="add">Adicionar</button>
+    </div>
+
+    <ul id="list"></ul>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
